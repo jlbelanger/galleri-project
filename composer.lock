@@ -74,12 +74,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/jlbelanger/galleri.git",
-                "reference": "87a6e0474e3b4750de304d7f1cb1da43c229cef0"
+                "reference": "0d8be534ed432b3dfa9325082dc75d8dca46098b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/jlbelanger/galleri/zipball/87a6e0474e3b4750de304d7f1cb1da43c229cef0",
-                "reference": "87a6e0474e3b4750de304d7f1cb1da43c229cef0",
+                "url": "https://api.github.com/repos/jlbelanger/galleri/zipball/0d8be534ed432b3dfa9325082dc75d8dca46098b",
+                "reference": "0d8be534ed432b3dfa9325082dc75d8dca46098b",
                 "shasum": ""
             },
             "require": {
@@ -117,7 +117,7 @@
                 "source": "https://github.com/jlbelanger/galleri/tree/main",
                 "issues": "https://github.com/jlbelanger/galleri/issues"
             },
-            "time": "2025-12-30T00:05:12+00:00"
+            "time": "2026-01-25T16:54:59+00:00"
         },
         {
             "name": "phpoption/phpoption",
